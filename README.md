@@ -19,13 +19,13 @@ Then open `http://localhost:8000`. A headset needs an `https` address.
 | | Mouse | Hand (webcam) | Headset |
 |---|---|---|---|
 | Select | Click | Pinch | Pinch or trigger |
-| Move a window | Drag its tab | Pinch the tab and move | Same |
+| Move a window | Drag its tab or the bar below it | Pinch the tab or bar and move | Same |
 | Scroll | Wheel or drag | Pinch and move | Pinch and move |
 | Resize | Drag the corner | Pinch with two hands | Pinch with two hands |
 | Open Apps | `H` | Hold a fist | Squeeze, or the shelf |
 | Look around | Drag empty space | Pinch empty space and move | Turn your head |
 
-"Head and pinch" in the Space app aims with your head and selects with a pinch.
+Choose "Look and pinch" at the start to aim with your head and select with a pinch. On a keyboard, `[` and `]` change the immersion and `R` recenters. Interface sounds can be turned off in Space.
 
 ## In use
 
