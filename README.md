@@ -2,6 +2,8 @@
 
 A spatial desktop that runs in a browser tab, in one HTML file of about 90 KB. Point, pinch, and hang windows in the space around you. Vesper is an original project. It is not made by Apple, does not run visionOS, and does not include Apple services.
 
+![The Apps view over a lake at dusk](docs/apps.jpg)
+
 ## Run it
 
 Open `index.html` in Chrome or Edge, or serve the folder:
@@ -25,9 +27,27 @@ Then open `http://localhost:8000`. A headset needs an `https` address.
 
 "Head and pinch" in the Space app aims with your head and selects with a pinch.
 
+## In use
+
+**Windows in the space around you.** Each one stays where you leave it and turns to face you.
+
+![Photos and Clock windows in a mountain meadow](docs/windows.jpg)
+
+**Hands through a webcam.** The panel at the top right shows the hands being tracked, and each hand gets its own cursor.
+
+![Two tracked hands pointing at the Apps view](docs/hands.jpg)
+
+**3D objects.** Orrery sets a model of the solar system in front of you.
+
+![Orrery under an aurora](docs/orrery.jpg)
+
 ## Apps
 
 Reader, Photos, Cinema, Desktop, Music, Notes, Weather, Maps, Clock, Calculator, Orrery, Sketch, Breathe, Space.
+
+## Size
+
+The page itself is about 100 KB. Hand tracking downloads about 10 MB the first time it is used, and head aiming about 4 MB more.
 
 ## Network and privacy
 
