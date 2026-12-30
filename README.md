@@ -27,6 +27,10 @@ Then open `http://localhost:8000`. A headset needs an `https` address.
 
 Choose "Look and pinch" at the start to aim with your head and select with a pinch. On a keyboard, `[` and `]` change the immersion and `R` recenters. Interface sounds can be turned off in Space.
 
+## Phone in a viewer
+
+On a phone, "Phone in a viewer" splits the screen for a cardboard-style viewer. The motion sensors turn the view, the back camera shows the room, and you pinch windows with your own hand. It needs an `https` address, plus camera and motion access. There is no lens correction yet.
+
 ## In use
 
 **Windows in the space around you.** Each one stays where you leave it and turns to face you.
