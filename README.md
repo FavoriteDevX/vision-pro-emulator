@@ -53,6 +53,10 @@ Reader, Photos, Cinema, Desktop, Music, Notes, Weather, Maps, Clock, Calculator,
 
 The page itself is about 100 KB. Hand tracking downloads about 10 MB the first time it is used, and head aiming about 4 MB more.
 
+## Realism
+
+Each place lights the windows and objects in it and has its own quiet sound, made in the browser. With the webcam view on, or with a phone in a viewer, your real hands pass in front of the windows. Sounds and movement can be turned off in Space.
+
 ## Network and privacy
 
 Webcam video is processed in the browser and is not uploaded. Hand tracking (MediaPipe) is downloaded on first use. Reader uses Wikipedia, Weather uses Open-Meteo, and Maps uses OpenStreetMap. Notes and settings stay in the browser.
